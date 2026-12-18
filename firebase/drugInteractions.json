@@ -1,0 +1,726 @@
+{
+  "drugInteractions": {
+    "acetaminophen": [
+      "amobarbital",
+      "anagrelide",
+      "anisindione",
+      "apalutamide",
+      "asparaginase erwinia chrysanthemi",
+      "asparaginase escherichia coli",
+      "atezolizumab",
+      "atropine",
+      "avelumab",
+      "bedaquiline",
+      "belladonna",
+      "benoxinate ophthalmic",
+      "benzocaine topical",
+      "benztropine",
+      "biperiden",
+      "black cohosh",
+      "brentuximab",
+      "bupivacaine",
+      "bupivacaine liposome",
+      "bupropion",
+      "busulfan",
+      "butabarbital",
+      "butalbital",
+      "calaspargase pegol",
+      "cannabidiol",
+      "carbamazepine",
+      "cemiplimab",
+      "ceritinib",
+      "charcoal",
+      "chloroprocaine",
+      "chloroprocaine ophthalmic",
+      "cholestyramine",
+      "cimetidine",
+      "clidinium",
+      "clofarabine",
+      "cocaine nasal",
+      "cocaine topical",
+      "cosibelimab",
+      "daclizumab",
+      "darifenacin",
+      "deferasirox",
+      "dibucaine topical",
+      "dicumarol",
+      "dicyclomine",
+      "diflunisal",
+      "dostarlimab",
+      "durvalumab",
+      "echinacea",
+      "efavirenz",
+      "encorafenib",
+      "epirubicin",
+      "ethanol",
+      "ethinyl estradiol",
+      "ethotoin",
+      "etidocaine",
+      "etranacogene dezaparvovec",
+      "fenofibrate",
+      "fenoldopam",
+      "fexinidazole",
+      "fidanacogene elaparvovec",
+      "flavoxate",
+      "fosphenytoin",
+      "givosiran",
+      "glycerol phenylbutyrate",
+      "glycopyrrolate",
+      "hydroxyprogesterone",
+      "hyoscyamine",
+      "idelalisib",
+      "imatinib",
+      "interferon beta-1a",
+      "interferon beta-1b",
+      "ipilimumab",
+      "isoniazid",
+      "ketoconazole",
+      "leflunomide",
+      "leniolisib",
+      "levobupivacaine",
+      "levoketoconazole",
+      "lidocaine",
+      "lidocaine ophthalmic",
+      "lidocaine otic",
+      "lidocaine topical",
+      "liraglutide",
+      "lomitapide",
+      "lorlatinib",
+      "mavorixafor",
+      "mepenzolate",
+      "mephenytoin",
+      "mephobarbital",
+      "mepivacaine",
+      "methohexital",
+      "methotrexate",
+      "methscopolamine",
+      "metoclopramide",
+      "mipomersen",
+      "naltrexone",
+      "nicotine",
+      "niraparib",
+      "nivolumab",
+      "olutasidenib",
+      "omaveloxolone",
+      "ospemifene",
+      "oxazepam",
+      "oxybutynin",
+      "pegaspargase",
+      "peginterferon beta-1a",
+      "pembrolizumab",
+      "pentobarbital",
+      "pexidartinib",
+      "phenobarbital",
+      "phenytoin",
+      "pirtobrutinib",
+      "pitolisant",
+      "pneumococcal 13-valent vaccine",
+      "pneumococcal 15-valent conjugate vaccine",
+      "pneumococcal 20-valent conjugate vaccine",
+      "pneumococcal 21-valent conjugate vaccine",
+      "pneumococcal 7-valent vaccine",
+      "pralsetinib",
+      "pramoxine topical",
+      "primidone",
+      "probenecid",
+      "procaine",
+      "procyclidine",
+      "propantheline",
+      "proparacaine ophthalmic",
+      "propranolol",
+      "ranitidine",
+      "ranitidine bismuth citrate",
+      "remdesivir",
+      "retifanlimab",
+      "rifampin",
+      "ritlecitinib",
+      "ropivacaine",
+      "rucaparib",
+      "scopolamine",
+      "secobarbital",
+      "sodium salicylate",
+      "solifenacin",
+      "sulfinpyrazone",
+      "tafamidis",
+      "teriflunomide",
+      "tetracaine",
+      "tetracaine ophthalmic",
+      "tetracaine topical",
+      "thioguanine",
+      "thiopental",
+      "tislelizumab",
+      "tolterodine",
+      "toripalimab",
+      "trabectedin",
+      "tremelimumab",
+      "trihexyphenidyl",
+      "trospium",
+      "valoctocogene roxaparvovec",
+      "varenicline",
+      "vemurafenib",
+      "warfarin",
+      "zidovudine"
+    ],
+    "acyclovir": [
+      "cimetidine",
+      "zidovudine"
+    ],
+    "amiloride": [
+      "potassium",
+      "ACE inhibitors",
+      "NSAIDs"
+    ],
+    "amoxicillin": [
+      "methotrexate",
+      "probenecid"
+    ],
+    "atenolol": [
+      "verapamil",
+      "digoxin",
+      "NSAIDs"
+    ],
+    "atorvastatin": [
+      "grapefruit juice",
+      "niacin",
+      "fibrates"
+    ],
+    "bacillus": [
+      "abatacept",
+      "abemaciclib",
+      "abrocitinib",
+      "acalabrutinib",
+      "adalimumab",
+      "afamitresgene     autoleucel",
+      "aldesleukin",
+      "alefacept",
+      "alemtuzumab",
+      "altretamine",
+      "amoxicillin",
+      "ampicillin",
+      "anakinra",
+      "anifrolumab",
+      "anisindione",
+      "anti-thymocyte globulin (rabbit)",
+      "asciminib",
+      "asparaginase escherichia coli",
+      "atezolizumab",
+      "atovaquone",
+      "avacopan",
+      "avapritinib",
+      "axicabtagene ciloleucel",
+      "azacitidine",
+      "azathioprine",
+      "azithromycin",
+      "bacampicillin",
+      "baricitinib",
+      "basiliximab",
+      "belantamab mafodotin",
+      "belatacept",
+      "belimumab",
+      "belinostat",
+      "bendamustine",
+      "benznidazole",
+      "betamethasone",
+      "bexarotene",
+      "bimekizumab",
+      "bleomycin",
+      "blinatumomab",
+      "bortezomib",
+      "bosutinib",
+      "brentuximab",
+      "brexucabtagene autoleucel",
+      "brigatinib",
+      "brodalumab",
+      "budesonide",
+      "busulfan",
+      "cabazitaxel",
+      "canakinumab",
+      "capecitabine",
+      "carboplatin",
+      "carfilzomib",
+      "carmustine",
+      "cefaclor",
+      "cefadroxil",
+      "cefdinir",
+      "cefditoren",
+      "cefixime",
+      "cefpodoxime",
+      "cefprozil",
+      "ceftibuten",
+      "cefuroxime",
+      "cephalexin",
+      "cephradine",
+      "certolizumab",
+      "chlorambucil",
+      "chloramphenicol",
+      "ciltacabtagene autoleucel",
+      "cinoxacin",
+      "ciprofloxacin",
+      "cisplatin",
+      "cladribine",
+      "clarithromycin",
+      "clindamycin",
+      "clofarabine",
+      "clofazimine",
+      "cloxacillin",
+      "cobimetinib",
+      "copanlisib",
+      "corticotropin",
+      "cortisone",
+      "cosibelimab",
+      "crizotinib",
+      "crovalimab",
+      "cyclophosphamide",
+      "cyclosporine",
+      "cytarabine",
+      "dacarbazine",
+      "daclizumab",
+      "dactinomycin",
+      "danicopan",
+      "dapsone",
+      "daratumumab",
+      "dasatinib",
+      "daunorubicin",
+      "daunorubicin liposomal",
+      "decitabine",
+      "deflazacort",
+      "delafloxacin",
+      "demeclocycline",
+      "denileukin diftitox",
+      "deucravacitinib",
+      "dexamethasone",
+      "dexrazoxane",
+      "dicloxacillin",
+      "dicumarol",
+      "dimethyl fumarate",
+      "dinutuximab",
+      "dirithromycin",
+      "diroximel fumarate",
+      "docetaxel",
+      "doxorubicin",
+      "doxorubicin liposomal",
+      "doxycycline",
+      "dupilumab",
+      "durvalumab",
+      "duvelisib",
+      "trovafloxacin",
+      "ublituximab",
+      "umbralisib",
+      "upadacitinib",
+      "uracil mustard",
+      "ustekinumab",
+      "vamorolone",
+      "vancomycin",
+      "vedolizumab",
+      "venetoclax",
+      "vilobelimab",
+      "vinblastine",
+      "vincristine",
+      "vincristine liposome",
+      "vinorelbine",
+      "voclosporin",
+      "warfarin",
+      "zanidatamab",
+      "zanubrutinib",
+      "zilucoplan",
+      "ziv-      aflibercept"
+    ],
+    "bupropion": [
+      "alcohol",
+      "antidepressants",
+      "antipsychotics"
+    ],
+    "carbamazepine": [
+      "grapefruit juice",
+      "erythromycin",
+      "fluoxetine"
+    ],
+    "celecoxib": [
+      "warfarin",
+      "ACE inhibitors",
+      "lithium"
+    ],
+    "cetirizine": [
+      "theophylline",
+      "erythromycin",
+      "alcohol"
+    ],
+    "ciprofloxacin": [
+      "theophylline",
+      "warfarin",
+      "antacids"
+    ],
+    "cisplatin": [
+      "aminoglycosides",
+      "furosemide"
+    ],
+    "clarithromycin": [
+      "warfarin",
+      "antacids",
+      "statins"
+    ],
+    "clonazepam": [
+      "alcohol",
+      "opioids",
+      "antidepressants"
+    ],
+    "clonidine": [
+      "beta-blockers",
+      "TCAs",
+      "MAO inhibitors"
+    ],
+    "clopidogrel": [
+      "aspirin",
+      "NSAIDs",
+      "warfarin"
+    ],
+    "clozapine": [
+      "ciprofloxacin",
+      "carbamazepine",
+      "ritonavir"
+    ],
+    "codeine": [
+      "alcohol",
+      "benzodiazepines",
+      "opioids"
+    ],
+    "cyclosporine": [
+      "rifampin",
+      "ketoconazole",
+      "NSAIDs"
+    ],
+    "dabigatran": [
+      "ketoconazole",
+      "rifampin",
+      "warfarin"
+    ],
+    "dextromethorphan": [
+      "MAO inhibitors",
+      "serotonergic drugs"
+    ],
+    "diazepam": [
+      "alcohol",
+      "opioids",
+      "antidepressants"
+    ],
+    "diclofenac": [
+      "warfarin",
+      "aspirin",
+      "lithium"
+    ],
+    "digoxin": [
+      "verapamil",
+      "amiodarone",
+      "quinidine"
+    ],
+    "diphenhydramine": [
+      "alcohol",
+      "benzodiazepines"
+    ],
+    "doxorubicin": [
+      "cyclophosphamide",
+      "tamoxifen"
+    ],
+    "duloxetine": [
+      "MAO inhibitors",
+      "tramadol",
+      "antiplatelets"
+    ],
+    "efavirenz": [
+      "methadone",
+      "carbamazepine",
+      "ethanol"
+    ],
+    "etoposide": [
+      "cyclophosphamide",
+      "ifosfamide",
+      "topotecan"
+    ],
+    "fluconazole": [
+      "warfarin",
+      "phenytoin",
+      "rifampin"
+    ],
+    "fluoxetine": [
+      "tramadol",
+      "warfarin",
+      "MAO inhibitors"
+    ],
+    "fondaparinux": [
+      "heparin",
+      "warfarin",
+      "antiplatelets"
+    ],
+    "furosemide": [
+      "digoxin",
+      "lithium",
+      "NSAIDs"
+    ],
+    "glibenclamide": [
+      "alcohol",
+      "NSAIDs",
+      "corticosteroids"
+    ],
+    "glipizide": [
+      "NSAIDs",
+      "warfarin",
+      "alcohol"
+    ],
+    "ibuprofen": [
+      "aspirin",
+      "acetaminophen",
+      "warfarin"
+    ],
+    "indomethacin": [
+      "methotrexate",
+      "diuretics",
+      "lithium"
+    ],
+    "isoniazid": [
+      "alcohol",
+      "rifampin",
+      "phenytoin"
+    ],
+    "itraconazole": [
+      "warfarin",
+      "digoxin",
+      "benzodiazepines"
+    ],
+    "ketamine": [
+      "benzodiazepines",
+      "alcohol",
+      "opioids"
+    ],
+    "lamotrigine": [
+      "valproic acid",
+      "carbamazepine",
+      "phenytoin"
+    ],
+    "levothyroxine": [
+      "calcium",
+      "iron",
+      "antacids"
+    ],
+    "linagliptin": [
+      "rifampin",
+      "insulin",
+      "sulfonylureas"
+    ],
+    "linezolid": [
+      "SSRIs",
+      "MAO inhibitors",
+      "tyramine-rich foods"
+    ],
+    "lisinopril": [
+      "spironolactone",
+      "diuretics",
+      "NSAIDs"
+    ],
+    "lopinavir": [
+      "ritonavir",
+      "midazolam",
+      "simvastatin"
+    ],
+    "loratadine": [
+      "ketoconazole",
+      "erythromycin"
+    ],
+    "lorazepam": [
+      "alcohol",
+      "opioids"
+    ],
+    "losartan": [
+      "NSAIDs",
+      "lithium",
+      "diuretics"
+    ],
+    "metformin": [
+      "insulin",
+      "glimepiride"
+    ],
+    "methadone": [
+      "benzodiazepines",
+      "CYP3A4 inhibitors",
+      "alcohol"
+    ],
+    "methotrexate": [
+      "NSAIDs",
+      "penicillin",
+      "indomethacin",
+      "naproxen"
+    ],
+    "metronidazole": [
+      "alcohol",
+      "warfarin",
+      "phenytoin"
+    ],
+    "mirtazapine": [
+      "alcohol",
+      "benzodiazepines",
+      "antidepressants"
+    ],
+    "naproxen": [
+      "warfarin",
+      "lithium",
+      "methotrexate"
+    ],
+    "nifedipine": [
+      "grapefruit juice",
+      "beta-blockers",
+      "rifampin"
+    ],
+    "nortriptyline": [
+      "MAO inhibitors",
+      "alcohol",
+      "tramadol"
+    ],
+    "omeprazole": [
+      "clopidogrel",
+      "diazepam",
+      "warfarin"
+    ],
+    "oseltamivir": [
+      "probenecid",
+      "antacids"
+    ],
+    "oxycodone": [
+      "alcohol",
+      "benzodiazepines",
+      "CNS depressants"
+    ],
+    "paclitaxel": [
+      "cisplatin",
+      "carboplatin",
+      "nephrotoxic drugs"
+    ],
+    "pantoprazole": [
+      "clopidogrel",
+      "methotrexate",
+      "atazanavir"
+    ],
+    "paroxetine": [
+      "aspirin",
+      "warfarin",
+      "tramadol",
+      "NSAIDs"
+    ],
+    "phenytoin": [
+      "carbamazepine",
+      "valproic acid",
+      "oral contraceptives",
+      "metronidazole",
+      "fluconazole"
+    ],
+    "pioglitazone": [
+      "insulin",
+      "gemfibrozil",
+      "NSAIDs"
+    ],
+    "prednisone": [
+      "NSAIDs",
+      "aspirin",
+      "diuretics"
+    ],
+    "quetiapine": [
+      "ketoconazole",
+      "fluconazole",
+      "CNS depressants"
+    ],
+    "rifampin": [
+      "warfarin",
+      "oral contraceptives",
+      "protease inhibitors"
+    ],
+    "ritonavir": [
+      "midazolam",
+      "simvastatin"
+    ],
+    "rosuvastatin": [
+      "cyclosporine",
+      "gemfibrozil",
+      "antacids"
+    ],
+    "sertraline": [
+      "tramadol",
+      "NSAIDs",
+      "MAO inhibitors"
+    ],
+    "sitagliptin": [
+      "insulin",
+      "glimepiride",
+      "furosemide"
+    ],
+    "spironolactone": [
+      "ACE inhibitors",
+      "potassium",
+      "NSAIDs"
+    ],
+    "tamoxifen": [
+      "warfarin",
+      "metronidazole",
+      "rifampin"
+    ],
+    "theophylline": [
+      "ciprofloxacin",
+      "erythromycin",
+      "cimetidine"
+    ],
+    "topiramate": [
+      "valproic acid",
+      "oral contraceptives",
+      "CNS depressants"
+    ],
+    "trazodone": [
+      "alcohol",
+      "CNS depressants",
+      "MAO inhibitors"
+    ],
+    "triamterene": [
+      "NSAIDs",
+      "ACE inhibitors",
+      "potassium"
+    ],
+    "ursodiol": [
+      "cholestyramine",
+      "colesevelam",
+      "colestipol"
+    ],
+    "valacyclovir": [
+      "probenecid",
+      "digoxin"
+    ],
+    "valproic acid": [
+      "phenytoin",
+      "lamotrigine",
+      "topiramate"
+    ],
+    "venlafaxine": [
+      "MAO inhibitors",
+      "tramadol",
+      "antiplatelets"
+    ],
+    "warfarin": [
+      "heparin",
+      "aspirin",
+      "clopidogrel",
+      "acetaminophen",
+      "duloxetine",
+      "paroxetine",
+      "fluconazole",
+      "clarithromycin",
+      "fondaparinux",
+      "tamoxifen",
+      "diclofenac",
+      "metronidazole"
+    ],
+    "zolpidem": [
+      "alcohol",
+      "opioids",
+      "benzodiazepines"
+    ],
+    "최시우": [
+      "박민서",
+      "한승희"
+    ]
+  }
+}
